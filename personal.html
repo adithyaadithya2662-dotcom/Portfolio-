@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Details — Adithya Portfolio</title>
+    <meta name="description" content="Personal details and contact page for Adithya from Hassan, Karnataka, studying 5th Semester CSE at Rajeev Institute of Technology." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">Adithya</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="education.html" class="nav-link">Education</a>
+          <a href="skills.html" class="nav-link">Skills</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="personal.html" class="nav-link is-active" aria-current="page">Personal</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="resume.html" class="btn btn-primary btn-sm">Resume</a>
+          <button type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <div class="mobile-drawer-inner">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="education.html" class="mobile-nav-link">Education</a>
+          <a href="skills.html" class="mobile-nav-link">Skills</a>
+          <a href="projects.html" class="mobile-nav-link">Projects</a>
+          <a href="personal.html" class="mobile-nav-link is-active">Personal Details</a>
+          <a href="resume.html" class="mobile-nav-link">Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <section class="dark-surface page-header">
+        <div class="container">
+          <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Personal Details</span></p>
+          <p class="page-kicker">Profile &amp; Contact · Hassan, Karnataka</p>
+          <h1 class="page-title">Personal Details</h1>
+          <p class="lead-dark">
+            Background information, academic affiliation, languages spoken, and a quick contact form validated with jQuery.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="personal-grid">
+            <div>
+              <h2 class="section-title" style="margin-bottom: 20px;">Personal Information</h2>
+              <div class="personal-photo-card">
+                <div class="personal-photo-frame">
+                  <img class="profile-photo-img is-visible" src="/src/assets/images/adithya_default_portrait_1798001855456.jpg" alt="Portrait of Adithya" referrerpolicy="no-referrer" />
+                  <div class="profile-photo-placeholder is-hidden" style="padding: 0;">
+                    <div class="profile-monogram" aria-hidden="true">A</div>
+                  </div>
+                </div>
+                <div style="flex: 1; min-width: 180px;">
+                  <strong style="display: block; font-family: var(--font-display); font-size: 1.05rem;">Profile Photo</strong>
+                  <p style="margin: 2px 0 12px; font-size: 0.8125rem; color: var(--ink-muted);">Replace anytime — updates on Home and Resume automatically.</p>
+                  <div class="photo-controls">
+                    <button type="button" class="btn btn-primary btn-sm" data-upload-photo data-label-empty="Change photo" data-label-filled="Change photo">Change photo</button>
+                    <button type="button" class="btn btn-outline btn-sm" data-remove-photo style="display: none;">Reset</button>
+                  </div>
+                  <p class="photo-status photo-status-light" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+              <table class="detail-table" aria-label="Adithya personal details">
+                <tbody>
+                  <tr>
+                    <th scope="row">Full Name</th>
+                    <td>Adithya</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Native Place</th>
+                    <td>
+                      Hassan, Karnataka, India
+                      <button type="button" class="copy-btn" data-copy="Hassan, Karnataka, India">Copy</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">School</th>
+                    <td>CKS Hassan</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pre-University College</th>
+                    <td>Hassan Public PU College</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Engineering College</th>
+                    <td>Rajeev Institute of Technology, Hassan, Karnataka</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Program &amp; Semester</th>
+                    <td>B.E. Computer Science &amp; Engineering (5th Semester)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Email</th>
+                    <td>
+                      adithyaadithya2662@gmail.com
+                      <button type="button" class="copy-btn" data-copy="adithyaadithya2662@gmail.com">Copy</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Languages Known</th>
+                    <td>Kannada, English, Hindi</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nationality</th>
+                    <td>Indian</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Interests</th>
+                    <td>Web Development, Problem Solving, Technology Reading, Travel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div>
+              <h2 class="section-title" style="margin-bottom: 20px;">Send a Message</h2>
+              <div class="form-card">
+                <form id="contact-form" novalidate>
+                  <div class="form-field">
+                    <label class="form-label" for="sender-name">Your Name</label>
+                    <input class="form-input" type="text" id="sender-name" name="name" placeholder="Enter your full name" autocomplete="name" />
+                    <div class="field-error" id="error-name" role="alert"></div>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="sender-email">Email Address</label>
+                    <input class="form-input" type="email" id="sender-email" name="email" placeholder="you@example.com" autocomplete="email" />
+                    <div class="field-error" id="error-email" role="alert"></div>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="sender-subject">Subject</label>
+                    <input class="form-input" type="text" id="sender-subject" name="subject" placeholder="Internship, project collaboration, or inquiry" />
+                    <div class="field-error" id="error-subject" role="alert"></div>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="sender-message">Message</label>
+                    <textarea class="form-textarea" id="sender-message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+                    <div class="field-error" id="error-message" role="alert"></div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary" style="width: 100%;">Validate &amp; Send Message</button>
+
+                  <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="current-year">2026</span> Adithya · Hassan, Karnataka</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="education.html">Education</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="personal.html">Personal</a>
+          <a href="resume.html">Resume</a>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">&uarr;</button>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/personal.js"></script>
+  </body>
+</html>

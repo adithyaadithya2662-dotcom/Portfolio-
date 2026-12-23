@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills — Adithya Portfolio</title>
+    <meta name="description" content="Ordered computer science and web development skills for Adithya with mastery percentages and jQuery-animated progress bars." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">Adithya</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="education.html" class="nav-link">Education</a>
+          <a href="skills.html" class="nav-link is-active" aria-current="page">Skills</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="personal.html" class="nav-link">Personal</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="resume.html" class="btn btn-primary btn-sm">Resume</a>
+          <button type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <div class="mobile-drawer-inner">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="education.html" class="mobile-nav-link">Education</a>
+          <a href="skills.html" class="mobile-nav-link is-active">Skills</a>
+          <a href="projects.html" class="mobile-nav-link">Projects</a>
+          <a href="personal.html" class="mobile-nav-link">Personal Details</a>
+          <a href="resume.html" class="mobile-nav-link">Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <section class="dark-surface page-header">
+        <div class="container">
+          <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Skills</span></p>
+          <p class="page-kicker">Technical Proficiency · Ordered by Mastery</p>
+          <h1 class="page-title">Computer Science Skills</h1>
+          <p class="lead-dark">
+            A ranked breakdown of 16 web engineering, programming, database, and core computer science skills developed through coursework and projects. Progress bars animate smoothly on page load using jQuery.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="skills-metrics" aria-label="Skills summary">
+            <div class="metric-box">
+              <p class="metric-label">Skills Shown</p>
+              <p class="metric-value" id="metric-total">16</p>
+            </div>
+            <div class="metric-box">
+              <p class="metric-label">Average Mastery</p>
+              <p class="metric-value" id="metric-average">79%</p>
+            </div>
+            <div class="metric-box">
+              <p class="metric-label">Highest Mastery</p>
+              <p class="metric-value" id="metric-highest">94%</p>
+            </div>
+            <div class="metric-box">
+              <p class="metric-label">Skill Areas</p>
+              <p class="metric-value" id="metric-categories">5</p>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-group" role="group" aria-label="Filter skills by category">
+              <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-category="Web Development" aria-pressed="false">Web</button>
+              <button type="button" class="filter-btn" data-category="Programming" aria-pressed="false">Programming</button>
+              <button type="button" class="filter-btn" data-category="Core CS" aria-pressed="false">Core CS</button>
+              <button type="button" class="filter-btn" data-category="Data &amp; Systems" aria-pressed="false">Databases</button>
+              <button type="button" class="filter-btn" data-category="Tools" aria-pressed="false">Tools</button>
+            </div>
+
+            <div class="sort-controls">
+              <label for="skills-sort" class="sort-label">Sort order</label>
+              <select id="skills-sort" class="select-input">
+                <option value="desc">Highest mastery first</option>
+                <option value="asc">Lowest mastery first</option>
+                <option value="name">Alphabetical (A–Z)</option>
+              </select>
+              <button type="button" id="replay-animation" class="btn btn-outline btn-sm">Replay animation</button>
+            </div>
+          </div>
+
+          <div id="skills-list" class="skills-list" role="list" aria-live="polite"></div>
+
+          <div class="legend-row" aria-label="Proficiency scale legend">
+            <span class="legend-item">
+              <span class="legend-swatch swatch-strong" aria-hidden="true"></span>
+              Strong (80% – 100%)
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch swatch-intermediate" aria-hidden="true"></span>
+              Intermediate (70% – 79%)
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch swatch-foundational" aria-hidden="true"></span>
+              Foundational (Below 70%)
+            </span>
+          </div>
+
+          <div class="hero-actions" style="margin-top: 32px;">
+            <a href="projects.html" class="btn btn-primary">See Applied Projects &rarr;</a>
+            <a href="resume.html" class="btn btn-outline">Open Printable Resume</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="current-year">2026</span> Adithya · Hassan, Karnataka</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="education.html">Education</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="personal.html">Personal</a>
+          <a href="resume.html">Resume</a>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">&uarr;</button>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/skills.js"></script>
+  </body>
+</html>

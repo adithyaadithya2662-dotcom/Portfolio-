@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adithya — Computer Science Portfolio</title>
+    <meta name="description" content="Multi-page personal portfolio for Adithya, 5th Semester B.E. Computer Science &amp; Engineering student at Rajeev Institute of Technology, Hassan, Karnataka." />
+    <meta property="og:title" content="Adithya — Computer Science Portfolio" />
+    <meta property="og:description" content="Separate HTML webpages for Education, Skills, Projects, Personal Details, and Resume built with HTML, CSS, JavaScript, and jQuery." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">Adithya</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+          <a href="education.html" class="nav-link">Education</a>
+          <a href="skills.html" class="nav-link">Skills</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="personal.html" class="nav-link">Personal</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="resume.html" class="btn btn-primary btn-sm">Resume</a>
+          <button type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <div class="mobile-drawer-inner">
+          <a href="index.html" class="mobile-nav-link is-active">Home</a>
+          <a href="education.html" class="mobile-nav-link">Education</a>
+          <a href="skills.html" class="mobile-nav-link">Skills</a>
+          <a href="projects.html" class="mobile-nav-link">Projects</a>
+          <a href="personal.html" class="mobile-nav-link">Personal Details</a>
+          <a href="resume.html" class="mobile-nav-link">Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- Atmospheric Dark Hero Section -->
+      <section class="dark-surface hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="page-kicker">Adithya · Hassan, Karnataka · 5th Semester B.E. CSE</p>
+              <h1 class="display-title">Welcome to my resume</h1>
+              <p class="lead-dark">
+                I'm Adithya, a Computer Science &amp; Engineering student at Rajeev Institute of Technology, Hassan. Use the links above or below to explore separate pages for my Education, Skills, Projects, Personal Details, and printable Resume.
+              </p>
+              <div class="hero-actions">
+                <a href="resume.html" class="btn btn-primary">Open Resume</a>
+                <a href="skills.html" class="btn btn-light">View Skills</a>
+                <a href="projects.html" class="btn btn-ghost-dark">Browse Projects</a>
+              </div>
+            </div>
+
+            <div class="hero-portrait-card">
+              <div class="hero-portrait-frame">
+                <img
+                  class="profile-photo-img is-visible"
+                  src="/src/assets/images/adithya_default_portrait_1798001855456.jpg"
+                  alt="Portrait of Adithya"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="profile-photo-placeholder is-hidden">
+                  <div class="profile-monogram" aria-hidden="true">A</div>
+                  <p class="profile-placeholder-hint">Click below to add your photo.</p>
+                </div>
+              </div>
+              <div class="hero-portrait-footer">
+                <div class="hero-portrait-meta">
+                  <strong>Adithya</strong>
+                  <span>5th Sem CSE · RIT Hassan</span>
+                </div>
+                <div class="photo-controls">
+                  <button type="button" class="btn btn-primary btn-sm" data-upload-photo data-label-empty="Change photo" data-label-filled="Change photo">Change photo</button>
+                  <button type="button" class="btn btn-ghost-dark btn-sm" data-remove-photo style="display: none;">Reset</button>
+                </div>
+              </div>
+              <p class="photo-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Floating Summary Strip -->
+      <div class="container floating-stats-wrap">
+        <div class="summary-strip" aria-label="Portfolio highlights">
+          <div class="summary-cell">
+            <p class="summary-item-label">Current Degree</p>
+            <p class="summary-item-value">B.E. in CSE</p>
+            <p class="summary-item-sub">5th Semester · RIT Hassan</p>
+          </div>
+          <div class="summary-cell">
+            <p class="summary-item-label">Native Place</p>
+            <p class="summary-item-value">Hassan</p>
+            <p class="summary-item-sub">Karnataka, India</p>
+          </div>
+          <div class="summary-cell">
+            <p class="summary-item-label">Ranked Skills</p>
+            <p class="summary-item-value tabular">16 Skills</p>
+            <p class="summary-item-sub">Ordered from 94% to 62%</p>
+          </div>
+          <div class="summary-cell">
+            <p class="summary-item-label">Architecture</p>
+            <p class="summary-item-value tabular">6 Pages</p>
+            <p class="summary-item-sub">HTML · CSS · JS · jQuery</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Snapshot -->
+      <section class="section-block">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media">
+              <img
+                src="/src/assets/images/hassan_campus_scene_1798001171059.jpg"
+                alt="Serene green engineering college campus in Hassan, Karnataka"
+                referrerpolicy="no-referrer"
+              />
+              <div class="media-fallback-label">Hassan, Karnataka · Academic Journey</div>
+            </div>
+
+            <div>
+              <p class="section-kicker">About Me</p>
+              <h2 class="section-title" style="margin-bottom: 16px;">Rooted in Hassan, focused on practical software engineering.</h2>
+              <p class="lead" style="font-size: 0.98rem;">
+                I completed my schooling at CKS Hassan and my pre-university studies at Hassan Public PU College before joining Rajeev Institute of Technology for my Bachelor of Engineering in Computer Science. I enjoy turning core algorithms, relational databases, and web standards into clean, dependable applications.
+              </p>
+
+              <div class="about-facts">
+                <div>
+                  <p class="about-fact-label">School</p>
+                  <p class="about-fact-value">CKS Hassan</p>
+                </div>
+                <div>
+                  <p class="about-fact-label">PU College</p>
+                  <p class="about-fact-value">Hassan Public PU College</p>
+                </div>
+                <div>
+                  <p class="about-fact-label">Degree</p>
+                  <p class="about-fact-value">Rajeev Institute of Technology</p>
+                </div>
+                <div>
+                  <p class="about-fact-label">Languages</p>
+                  <p class="about-fact-value">Kannada, English, Hindi</p>
+                </div>
+              </div>
+
+              <div class="hero-actions" style="margin-top: 0;">
+                <a href="education.html" class="btn btn-primary btn-sm">Full Education Timeline &rarr;</a>
+                <a href="personal.html" class="btn btn-outline btn-sm">Personal Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Skills Preview (animated via jQuery on load) -->
+      <section class="section-band">
+        <div class="container">
+          <div class="home-skills-grid">
+            <div>
+              <p class="section-kicker">Technical Strengths</p>
+              <h2 class="section-title" style="margin-bottom: 16px;">Top skills ordered by mastery percentage.</h2>
+              <p class="lead" style="font-size: 0.98rem; margin-bottom: 24px;">
+                From semantic HTML5 and responsive CSS3 layouts to C programming, JavaScript, SQL databases, and jQuery interactivity — view all 16 ranked skills with filters and sorting on the dedicated Skills page.
+              </p>
+              <a href="skills.html" class="btn btn-primary btn-sm">Open All 16 Skills &rarr;</a>
+            </div>
+
+            <div class="home-skills-card" aria-label="Top 5 technical skills preview">
+              <div class="preview-skill-item">
+                <div class="preview-skill-head">
+                  <strong>HTML5 &amp; Semantic Markup</strong>
+                  <span class="preview-skill-pct">94%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-percent="94"></div>
+                </div>
+              </div>
+
+              <div class="preview-skill-item">
+                <div class="preview-skill-head">
+                  <strong>CSS3 &amp; Responsive Layouts</strong>
+                  <span class="preview-skill-pct">90%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-percent="90"></div>
+                </div>
+              </div>
+
+              <div class="preview-skill-item">
+                <div class="preview-skill-head">
+                  <strong>C Programming</strong>
+                  <span class="preview-skill-pct">88%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-percent="88"></div>
+                </div>
+              </div>
+
+              <div class="preview-skill-item">
+                <div class="preview-skill-head">
+                  <strong>JavaScript (ES6+)</strong>
+                  <span class="preview-skill-pct">86%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-percent="86"></div>
+                </div>
+              </div>
+
+              <div class="preview-skill-item">
+                <div class="preview-skill-head">
+                  <strong>SQL &amp; Relational Databases</strong>
+                  <span class="preview-skill-pct">84%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-percent="84"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Preview -->
+      <section class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Featured Work</p>
+              <h2 class="section-title">Selected Projects</h2>
+            </div>
+            <a href="projects.html" class="btn btn-outline btn-sm">View All 6 Projects &rarr;</a>
+          </div>
+
+          <div class="projects-grid">
+            <a href="projects.html" class="project-card">
+              <div class="project-thumb">
+                <img
+                  src="/src/assets/images/project_campus_portal_1798001170866.jpg"
+                  alt="RIT Student Academic Portal displayed on a laptop"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback-label">RIT Student Academic Portal</div>
+              </div>
+              <div class="project-body">
+                <div class="meta-line">Web Development · 2026</div>
+                <h3 class="project-title">RIT Student Academic Portal</h3>
+                <p class="project-desc">Multi-page dashboard tracking semester subjects, attendance goals, and internal assessment scores.</p>
+                <span class="directory-link-text">Inspect project &rarr;</span>
+              </div>
+            </a>
+
+            <a href="projects.html" class="project-card">
+              <div class="project-thumb">
+                <img
+                  src="/src/assets/images/project_algorithm_viz_1798001171544.jpg"
+                  alt="Sorting and Graph Algorithm Visualizer on a desktop monitor"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback-label">Algorithm Visualizer</div>
+              </div>
+              <div class="project-body">
+                <div class="meta-line">Core CS · 2026</div>
+                <h3 class="project-title">Sorting &amp; Graph Visualizer</h3>
+                <p class="project-desc">Step-by-step browser visualizer for Bubble, Merge, and Quick Sort alongside BFS/DFS traversals.</p>
+                <span class="directory-link-text">Inspect project &rarr;</span>
+              </div>
+            </a>
+
+            <a href="projects.html" class="project-card">
+              <div class="project-thumb">
+                <img
+                  src="/src/assets/images/project_library_dbms_1798001171805.jpg"
+                  alt="University library study table with computer science textbooks"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback-label">College Library DBMS</div>
+              </div>
+              <div class="project-body">
+                <div class="meta-line">Databases · 2025</div>
+                <h3 class="project-title">College Library DBMS</h3>
+                <p class="project-desc">3NF relational database schema and web lookup console for cataloging, borrowing, and fine calculation.</p>
+                <span class="directory-link-text">Inspect project &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Multi-Page Directory -->
+      <section class="section-band">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Site Navigation</p>
+              <h2 class="section-title">Explore Every Webpage</h2>
+              <p class="lead" style="margin-top: 8px; font-size: 0.95rem;">
+                Each section opens as its own independent HTML document — no single-page scroll anchors.
+              </p>
+            </div>
+          </div>
+
+          <div class="directory-grid">
+            <a href="education.html" class="directory-card">
+              <div>
+                <p class="directory-index">01 · education.html</p>
+                <h3 class="directory-title">Education</h3>
+                <p class="directory-desc">Timeline from CKS Hassan and Hassan Public PU College to Rajeev Institute of Technology with expandable coursework.</p>
+              </div>
+              <span class="directory-link-text">Open Education &rarr;</span>
+            </a>
+
+            <a href="skills.html" class="directory-card">
+              <div>
+                <p class="directory-index">02 · skills.html</p>
+                <h3 class="directory-title">Skills</h3>
+                <p class="directory-desc">16 ordered computer science skills with animated jQuery progress bars, category filters, and sorting controls.</p>
+              </div>
+              <span class="directory-link-text">Open Skills &rarr;</span>
+            </a>
+
+            <a href="projects.html" class="directory-card">
+              <div>
+                <p class="directory-index">03 · projects.html</p>
+                <h3 class="directory-title">Projects</h3>
+                <p class="directory-desc">Web, systems, and database projects with live search, filtering, and accessible modal highlights.</p>
+              </div>
+              <span class="directory-link-text">Open Projects &rarr;</span>
+            </a>
+
+            <a href="resume.html" class="directory-card">
+              <div>
+                <p class="directory-index">04 · resume.html</p>
+                <h3 class="directory-title">Resume</h3>
+                <p class="directory-desc">Printable A4 curriculum vitae with compact view toggle and instant plain-text resume download.</p>
+              </div>
+              <span class="directory-link-text">Open Resume &rarr;</span>
+            </a>
+
+            <a href="personal.html" class="directory-card">
+              <div>
+                <p class="directory-index">05 · personal.html</p>
+                <h3 class="directory-title">Personal Details</h3>
+                <p class="directory-desc">Complete personal profile, languages, copy helpers, and a jQuery-validated contact form.</p>
+              </div>
+              <span class="directory-link-text">Open Personal Details &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Dark CTA Banner -->
+      <section class="section-block">
+        <div class="container">
+          <div class="dark-surface cta-banner">
+            <div>
+              <h2>Ready to review my full resume or get in touch?</h2>
+              <p>Open the print-ready resume page for an A4 PDF copy, or visit Personal Details to send a message directly.</p>
+            </div>
+            <div class="cta-actions">
+              <a href="resume.html" class="btn btn-light">Open Resume</a>
+              <a href="personal.html" class="btn btn-ghost-dark">Personal Details</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="current-year">2026</span> Adithya · Hassan, Karnataka</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="education.html">Education</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="personal.html">Personal</a>
+          <a href="resume.html">Resume</a>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">&uarr;</button>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>
